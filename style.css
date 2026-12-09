@@ -1,0 +1,56 @@
+#wa-toggle {
+  all: initial !important;
+  position: fixed !important;
+  left: 16px !important;
+  bottom: 16px !important;
+  z-index: 2147483000 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 8px 12px !important;
+  box-sizing: border-box !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(167, 139, 250, 0.45) !important;
+  background: #0f0f17 !important;
+  color: #e2e8f0 !important;
+  font: 600 12px/1.2 system-ui, -apple-system, "Segoe UI", sans-serif !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45) !important;
+}
+
+#wa-toggle:focus-visible {
+  outline: 2px solid #a78bfa !important;
+  outline-offset: 2px !important;
+}
+
+#wa-toggle .wa-knob {
+  all: initial !important;
+  position: relative !important;
+  display: block !important;
+  flex: none !important;
+  width: 34px !important;
+  height: 18px !important;
+  border-radius: 999px !important;
+  background: #3f3f4d !important;
+}
+
+#wa-toggle .wa-knob::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 2px !important;
+  left: 2px !important;
+  width: 14px !important;
+  height: 14px !important;
+  border-radius: 50% !important;
+  background: #e2e8f0 !important;
+}
+
+#wa-toggle[data-on="true"] .wa-knob { background: #a78bfa !important; }
+#wa-toggle[data-on="true"] .wa-knob::after { left: 18px !important; }
+
+#wa-toggle .wa-label {
+  all: initial !important;
+  color: inherit !important;
+  font: inherit !important;
+  white-space: nowrap !important;
+}

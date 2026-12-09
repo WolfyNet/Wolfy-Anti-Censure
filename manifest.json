@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Wolfy Anti Censure",
+  "version": "1.0.0",
+  "description": "Intercepte les messages du chat avant envoi et leur applique un traitement configurable.",
+  "icons": {
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.wolfy.net/*"],
+      "js": ["interceptor.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["*://*.wolfy.net/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["icon.png"],
+      "matches": ["*://*.wolfy.net/*"]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "anticensure@wolfy-tools.net",
+      "strict_min_version": "109.0"
+    }
+  }
+}
